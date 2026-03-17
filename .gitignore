@@ -12,7 +12,11 @@ __pycache__/
 # Training artifacts and large assets
 Face-Mask-Detection/dataset/**
 !Face-Mask-Detection/dataset/
-!Face-Mask-Detection/dataset/**/
+!Face-Mask-Detection/dataset/.gitkeep
+!Face-Mask-Detection/dataset/with_mask/
+!Face-Mask-Detection/dataset/with_mask/.gitkeep
+!Face-Mask-Detection/dataset/without_mask/
+!Face-Mask-Detection/dataset/without_mask/.gitkeep
 !Face-Mask-Detection/dataset/**/.gitkeep
 dataset/
 Face-Mask-Detection/training.png

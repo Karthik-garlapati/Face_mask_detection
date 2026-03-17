@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+.env/
+
+# Training artifacts and large assets
+Face-Mask-Detection/dataset/**
+!Face-Mask-Detection/dataset/
+!Face-Mask-Detection/dataset/**/
+!Face-Mask-Detection/dataset/**/.gitkeep
+dataset/
+Face-Mask-Detection/training.png
+Face-Mask-Detection/face_detector/*.caffemodel

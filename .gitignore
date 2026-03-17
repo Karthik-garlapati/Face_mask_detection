@@ -12,3 +12,4 @@ __pycache__/
 # Training artifacts and large assets
 Face-Mask-Detection/training.png
 Face-Mask-Detection/face_detector/*.caffemodel
+dataset/
